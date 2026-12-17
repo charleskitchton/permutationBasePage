@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <link rel="stylesheet" href="style.css">
+ <script src="script.js" defer></script>
+<title>Responsive MathJax Equation</title>
+
+
+
+    <!-- MathJax 4: automatic line breaking + context menu -->
+    <script id="MathJax-script" async
+            src="https://cdn.jsdelivr.net/npm/mathjax@4/mml-chtml.js"></script>
+			
+			
+
+</head>
+<body>
+
+
+<header>
+  <h1 class="am">The Math Lab</h1>
+  <p class="am">Discrete Mathematics
+   Tutorial 3: Permutations</p>
+</header>
+
+<nav aria-label="Main navigation">
+  <button class="nav-toggle" type="button" aria-label="Open navigation menu"
+          aria-expanded="false" aria-controls="main-nav-links">
+    &#9776;
+  </button>
+  <ul class="navLink" id="main-nav-links">
+    <li><a href="https://www.wtamu.edu/academic/anns/mps/math/mathlab/">VML</a></li>
+    <li><a href="https://www.wtamu.edu/academic/anns/mps/math/mathlab/col_algebra/index.htm">COLLEGE ALGEBRA</a></li>
+    <li><a href="https://www.wtamu.edu/academic/anns/mps/math/mathlab/int_algebra/index.htm">INTERMEDIATE ALGEBRA</a></li>
+    <li><a href="https://www.wtamu.edu/academic/anns/mps/math/mathlab/beg_algebra/">BEGINNING ALGEBRA</a></li>
+    <li><a href="https://www.wtamu.edu/academic/anns/mps/math/mathlab/gre/index.htm">GRE MATH</a></li>
+    <li><a href="https://www.wtamu.edu/academic/anns/mps/math/mathlab/thea/index.htm">THEA/ACCUPLACER</a></li>
+  </ul>
+    
+ 
+</nav>
+
+
+
+
+  
+  <main>
+  <div class="mathLink"><a href="http://www.wtamu.edu"><b>NEU</b></a> <strong>&gt; <a href="http://www.wtamu.edu/mathlab">The Math Lab</a> &gt; <a href="http://www.wtamu.edu/academic/anns/mps/math/mathlab/int_algebra/index.htm">Discrete Mathematics</a></strong>
+      &nbsp;<br></div>
+    <section>
+       <div class="text-content">
+          <h2>What is a Permutation?</h2>
+          <p>A <b>permutation</b> is an arrangement of objects 
+		  in a specific order. Unlike combinations, the order 
+		  of selection matters in permutations.  </p>
+		  
+		  <p>For example, arranging the letters <b>A, B, C</b> gives 
+		  different permutations depending on their order: 
+		  ABC, ACB, BAC, BCA, CAB, CBA — a total of <b>6</b> arrangements.
+          Permutations are used when the sequence or arrangement 
+		  of items is important.</p>
+          
+        </div>
+    </section>
+	
+	<section>
+       <div class="text-content">
+          <h2>The Permutation Formula</h2>
+          <p>The number of ways to arrange <math><mi>r</mi></math> objects chosen from 
+          <math><mi>n</mi></math> mathdistinct objects is given by:  </p>
+		  
+		  <math display="block"><mi>P</mi><mo>(</mo><mi>n</mi><mo>,</mo><mi>r</mi><mo>)
+		  </mo><mo>=</mo><mfrac><mrow><mi>n</mi><mo>!</mo></mrow><mrow>
+		  <mo>(</mo><mi>n</mi><mo>-</mo><mi>r</mi><mo>)</mo><mo>!</mo>
+		  </mrow></mfrac></math>
+		  
+		  <p>Where:</p>
+	  <ul>
+        <li><math><mi>n</mi></math> = total number of distinct objects</li>
+        <li><math><mi>r</mi></math> = number of objects selected and arranged</li>
+        <li><math><mi>n</mi><mi>!</mi></math> = <math><mi>n</mi></math> factorial = <math><mi>n</mi><mo>&#xd7;</mo>
+		<mo>(</mo><mi>n</mi><mo>-</mo><mn>1</mn><mo>)</mo><mo>&#xd7;</mo><mo>(</mo><mi>n</mi><mo>-</mo>
+		<mn>2</mn><mo>)</mo><mo>&#xd7;</mo><mo>&#xb7;</mo><mo>&#xb7;</mo><mo>&#xb7;</mo><mo>&#xd7;</mo><mn>1</mn></math> </li>
+      </ul>
+	
+	      <p><strong>Special case:</strong> When all <math><mi>n</mi></math> objects are arranged 
+		  <math><mo>(</mo><mi>r</mi><mo>=</mo><mi>n</mi><mo>)</mo></math>:</p>
+          
+		  <math display="block"><mi>P</mi><mo>(</mo><mi>n</mi><mo>,</mo><mi>n</mi><mo>)
+		  </mo><mo>=</mo><mi>n</mi><mo>!</mo></math>
+        </div>
+    </section>
+	
+	<section>
+       <div class="text-content">
+          <h2>Factorial Notation</h2>
+		  
+		  <p>The factorial of a non-negative integer <math><mi>n</mi></math> written
+		  <math><mi>n</mi><mi>!</mi></math>, is the product of all positive integers from 1 to
+		  <math><mi>n</mi></math>.</p>
+          
+	<table class="responsive-table">
+    <thead>
+      <tr>
+        <th scope="col">Expression</th>
+        <th scope="col">Expansion</th>
+        <th scope="col">Value</th>
+      </tr>
+    </thead>
+    <tbody>
+      <!-- Row 1 (Data Row 1) -->
+      <tr>
+        <td data-label="Expression"><math><mn>0</mn><mo>!</mo></math></td>
+        <td data-label="Expansion">Defined as 1</td>
+        <td data-label="Value">1</td>
+      </tr>
+      <!-- Row 2 (Data Row 2) -->
+      <tr>
+        <td data-label="Expression"><math><mn>1</mn><mo>!</mo></math></td>
+        <td data-label="Expansion"><math><mn>1</mn></math></td>
+        <td data-label="Value">1</td>
+      </tr>
+      <!-- Row 3 (Data Row 3) -->
+      <tr>
+        <td data-label="Expression"><math><mn>2</mn><mo>!</mo></math></td>
+        <td data-label="Expansion"><math><mn>2</mn><mo>&#xd7;</mo><mn>1</mn></math></td>
+        <td data-label="Value">2</td>
+      </tr>
+      <!-- Row 4 (Data Row 4) -->
+      <tr>
+        <td data-label="Expression"><math><mn>3</mn><mo>!</mo></math></td>
+        <td data-label="Expansion"><math><mn>3</mn><mo>&#xd7;</mo><mn>2</mn><mo>&#xd7;</mo><mn>1</mn></math></td>
+        <td data-label="Value">6</td>
+      </tr>
+      <!-- Row 5 (Data Row 5) -->
+      <tr>
+        <td data-label="Expression"><math><mn>4</mn><mo>!</mo></math></td>
+        <td data-label="Expansion"><math><mn>4</mn><mo>&#xd7;</mo><mn>3</mn><mo>&#xd7;</mo><mn>2</mn><mo>&#xd7;</mo><mn>1</mn></math></td>
+        <td data-label="Value">24</td>
+      </tr>
+      <!-- Row 6 (Data Row 6) -->
+      <tr>
+        <td data-label="Expression"><math><mn>5</mn><mo>!</mo></math></td>
+        <td data-label="Expansion"><math><mn>5</mn><mo>&#xd7;</mo><mn>4</mn><mo>&#xd7;</mo><mn>3</mn><mo>&#xd7;</mo><mn>2</mn><mo>&#xd7;</mo><mn>1</mn></math></td>
+        <td data-label="Value">120</td>
+      </tr>
+    </tbody>
+  </table>
+		 
+	</div>
+  </section>
+	
+	
+  <section>
+       <div class="text-content">
+          <h2>Worked Examples</h2>
+		  <h3>Example 1: Arranging All Items</h3>
+          <p>How many ways can 4 books be arranged on a shelf?  </p>
+		  <p>Here <math><mi>n</mi><mo>=</mo><mn>4</mn></math> and <math><mi>r</mi><mo>=</mo><mn>4</mn></math></p>
+		  
+		  <math display="block"><mi>P</mi><mo>(</mo><mn>4</mn><mo>,</mo><mn>4</mn><mo>)</mo><mo>=</mo><mn>4</mn><mo>!</mo><mo>=</mo><mn>4</mn><mo>&#xd7;</mo><mn>3</mn><mo>&#xd7;</mo><mn>2</mn><mo>&#xd7;</mo><mn>1</mn><mo>=</mo><mn mathvariant="bold">24</mn></math>
+		
+		
+		 
+		  <h3>Example 2: Selecting and Arranging a Subset</h3>
+          <p>How many ways can 3 students be chosen from a group of 7 and seated in a row?  </p>
+		  <p>Here <math><mi>n</mi><mo>=</mo><mn>7</mn></math> and <math><mi>r</mi><mo>=</mo><mn>3</mn></math></p>
+		  
+		  <math display="block"><mi>P</mi><mo>(</mo><mn>7</mn><mo>,</mo><mn>3</mn><mo>)</mo><mo>=</mo><mfrac><mrow><mn>7</mn><mo>!</mo></mrow><mrow><mo>(</mo><mn>7</mn><mo>-</mo><mn>3</mn><mo>)</mo><mo>!</mo></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>7</mn><mo>!</mo></mrow><mrow><mn>4</mn><mo>!</mo></mrow></mfrac><mo>=</mo><mn>7</mn><mo>&#xd7;</mo><mn>6</mn><mo>&#xd7;</mo><mn>5</mn><mo>=</mo><mn>210</mn></math>
+		
+		
+		  <h3>Example 3: Arranging Letters</h3>
+          <p> How many different 2-letter arrangements can be made from the letters in the word MATH? </p>
+		  <p>Here <math><mi>n</mi><mo>=</mo><mn>4</mn></math> and <math><mi>r</mi><mo>=</mo><mn>2</mn></math></p>
+		  
+		  <math display="block"><mi>P</mi><mo>(</mo><mn>4</mn><mo>,</mo><mn>2</mn><mo>)</mo><mo>=</mo><mfrac><mrow><mn>4</mn><mo>!</mo></mrow><mrow><mo>(</mo><mn>4</mn><mo>-</mo><mn>2</mn><mo>)</mo><mo>!</mo></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>4</mn><mo>!</mo></mrow><mrow><mn>2</mn><mo>!</mo></mrow></mfrac><mo>=</mo><mn>4</mn><mo>&#xd7;</mo><mn>3</mn><mo>=</mo><mn mathvariant="bold">12</mn></math>
+		</div>
+   </section>
+   
+   <section>
+       <div class="text-content">
+          <h2>Factorial Notation</h2>
+		  
+		  <p>The factorial of a non-negative integer <math><mi>n</mi></math> written
+		  <math><mi>n</mi><mi>!</mi></math>, is the product of all positive integers from 1 to
+		  <math><mi>n</mi></math>.</p>
+          
+	<table class="responsive-table">
+    <thead>
+      <tr>
+        <th scope="col">Notation</th>
+        <th scope="col">Meaning</th>
+        
+      </tr>
+    </thead>
+    <tbody>
+      <!-- Row 1 (Data Row 1) -->
+      <tr>
+        <td data-label="Notation"><math><mi>P</mi><mo>(</mo><mi>n</mi><mo>,</mo><mi>r</mi><mo>)</mo></math></td>
+        <td data-label="Meaning">Permutations of <math><mi>n</mi></math> objects taken <math><mi>r</mi></math>at a time</td>
+        
+      </tr>
+      <!-- Row 2 (Data Row 2) -->
+      <tr>
+         <td data-label="Notation"><math><msup><mrow/><mi>n</mi></msup><msub><mi>P</mi><mi>r</mi></msub></math></td>
+        <td data-label="Meaning">Alternate notation for <math><mi>P</mi><mo>(</mo><mi>n</mi><mo>,</mo><mi>r</mi><mo>)</mo></math></td>
+      </tr>
+      <!-- Row 3 (Data Row 3) -->
+      <tr>
+        <td data-label="Notation"><math><mi>n</mi><mi>!</mi></math></td>
+        <td data-label="Meaning"><math><mi>n</mi></math>factorial: product of all integers from 1 to <math><mi>n</mi></math></td>
+      </tr>
+      <!-- Row 4 (Data Row 4) -->
+      <tr>
+        <td data-label="Notation"><math><mn>0</mn><mo>!</mo></math></td>
+        <td data-label="Meaning">Equals 1 by definition</td>
+      </tr>
+      <!-- Row 5 (Data Row 5) -->
+      <tr>
+        <td data-label="Notation"><math><mi>P</mi><mo>(</mo><mi>n</mi><mo>,</mo><mi>n</mi><mo>)</mo></math></td>
+        <td data-label="Meaning">Number of ways to arrange all <math><mi>n</mi></math> objects = <math><mi>n</mi><mi>!</mi></math></td>
+      </tr>
+      
+    
+    </tbody>
+  </table>
+		 
+	</div>
+  </section>
+  
+  <section>
+       <div class="text-content">
+          <h2>Permutations vs. Combinations</h2>
+		  
+		  <p>A key distinction in counting problems is whether <b>order matters</b>:</p>
+          
+	<table class="responsive-table">
+    <thead>
+      <tr>
+        <th scope="col">Feature</th>
+        <th scope="col">Permutation</th>
+		<th scope="col">Combination</th>
+      </tr>
+    </thead>
+    <tbody>
+      <!-- Row 1 (Data Row 1) -->
+      <tr>
+        <td data-label="Feature">Order matters?</td>
+        <td data-label="Permutation">Yes</td>
+        <td data-label="Combination">No</td>
+      </tr>
+      <!-- Row 2 (Data Row 2) -->
+      <tr>
+        <td data-label="Feature">Formula</td>
+        <td data-label="Permutation"><math><mfrac><mrow><mi>n</mi><mo>!</mo></mrow><mrow><mo>(</mo><mi>n</mi><mo>-</mo><mi>r</mi><mo>)</mo><mo>!</mo></mrow></mfrac></math></td>
+        <td data-label="Combination"><math><mfrac><mrow><mi>n</mi><mo>!</mo></mrow><mrow><mi>r</mi><mo>!</mo><mo>(</mo><mi>n</mi><mo>-</mo><mi>r</mi><mo>)</mo><mo>!</mo></mrow></mfrac></math></td> 
+      </tr>
+      <!-- Row 3 (Data Row 3) -->
+      <tr>
+        <td data-label="Feature">Example</td>
+        <td data-label="Permutation">Arranging runners in 1st, 2nd, 3rd place</td>
+        <td data-label="Combination">Choosing 3 toppings for a pizza</td>
+      </tr>
+      <!-- Row 4 (Data Row 4) -->
+      <tr>
+        <td data-label="Feature"><math><mi>P</mi><mo>(</mo><mn>4</mn><mo>,</mo><mn>2</mn><mo>)</mo></math> vs <math><mi>C</mi><mo>(</mo><mn>4</mn><mo>,</mo><mn>2</mn><mo>)</mo></math></td>
+        <td data-label="Permutation">12</td>
+        <td data-label="Combination">6</td>
+      </tr>
+      
+      
+    
+    </tbody>
+  </table>
+		 
+	</div>
+  </section>
+  
+    <section>
+       <div class="text-content">
+          <h2>Visualizing Permutations and Combinations</h2>
+		  <p>These diagrams show the same three letters — A, B, and C — being handled two different ways. Notice how order changes the outcome for permutations, but not for combinations.</p>
+		  
+		  
+		  <div class="diagram-grid">
+        <div class="diagram-card">
+            <svg viewBox="0 0 320 240" xmlns="http://www.w3.org/2000/svg">
+                <text x="160" y="24" text-anchor="middle" font-family="Arial" font-size="15" font-weight="bold" fill="#0026d1">Permutations: Order Matters</text>
+
+                <!-- podium -->
+                <rect x="120" y="130" width="50" height="50" fill="#0026d1"/>
+                <rect x="60" y="150" width="50" height="30" fill="#98a5d4"/>
+                <rect x="180" y="160" width="50" height="20" fill="#506bb3"/>
+                <text x="145" y="160" text-anchor="middle" font-family="Arial" font-size="12" fill="#fff">1st</text>
+                <text x="85" y="170" text-anchor="middle" font-family="Arial" font-size="12" fill="#fff">2nd</text>
+                <text x="205" y="175" text-anchor="middle" font-family="Arial" font-size="12" fill="#fff">3rd</text>
+
+                <!-- letter tiles on podium -->
+                <rect x="130" y="100" width="30" height="30" rx="5" fill="#333"/>
+                <text x="145" y="121" text-anchor="middle" font-family="Arial" font-size="16" fill="#fff">A</text>
+                <rect x="70" y="120" width="30" height="30" rx="5" fill="#333"/>
+                <text x="85" y="141" text-anchor="middle" font-family="Arial" font-size="16" fill="#fff">B</text>
+                <rect x="190" y="130" width="30" height="30" rx="5" fill="#333"/>
+                <text x="205" y="151" text-anchor="middle" font-family="Arial" font-size="16" fill="#fff">C</text>
+
+                <text x="160" y="205" text-anchor="middle" font-family="Arial" font-size="13" fill="#333">Result: A, B, C</text>
+
+                <line x1="20" y1="220" x2="300" y2="220" stroke="#c7c7c7" stroke-width="1"/>
+                <text x="160" y="235" text-anchor="middle" font-family="Arial" font-size="11" fill="#777">Swap A and B → a completely new arrangement: B, A, C</text>
+            </svg>
+            <p class="diagram-caption">Placing A, B, and C onto 1st, 2nd, and 3rd place creates a different result for every order — that's a permutation.</p>
+        </div>
+
+        <div class="diagram-card">
+            <svg viewBox="0 0 320 240" xmlns="http://www.w3.org/2000/svg">
+                <text x="160" y="24" text-anchor="middle" font-family="Arial" font-size="15" font-weight="bold" fill="#0026d1">Combinations: Order Doesn't Matter</text>
+
+                <!-- basket / group circle -->
+                <circle cx="160" cy="120" r="70" fill="#98a5d4" stroke="#0026d1" stroke-width="2" stroke-dasharray="6 4"/>
+                <text x="160" y="60" text-anchor="middle" font-family="Arial" font-size="12" fill="#0026d1">Group</text>
+
+                <rect x="115" y="95" width="30" height="30" rx="5" fill="#333"/>
+                <text x="130" y="116" text-anchor="middle" font-family="Arial" font-size="16" fill="#fff">A</text>
+                <rect x="165" y="95" width="30" height="30" rx="5" fill="#333"/>
+                <text x="180" y="116" text-anchor="middle" font-family="Arial" font-size="16" fill="#fff">B</text>
+                <rect x="140" y="135" width="30" height="30" rx="5" fill="#333"/>
+                <text x="155" y="156" text-anchor="middle" font-family="Arial" font-size="16" fill="#fff">C</text>
+
+                <text x="160" y="205" text-anchor="middle" font-family="Arial" font-size="13" fill="#333">Result: {A, B, C}</text>
+
+                <line x1="20" y1="220" x2="300" y2="220" stroke="#c7c7c7" stroke-width="1"/>
+                <text x="160" y="235" text-anchor="middle" font-family="Arial" font-size="11" fill="#777">Rearranging A, B, C inside the group still gives the SAME set</text>
+            </svg>
+            <p class="diagram-caption">As long as A, B, and C are all selected, the group is identical no matter what order they were picked in — that's a combination.</p>
+        </div>
+		  
+		</div>
+   </section>
+   
+
+   
+   <section>
+       <div class="text-content">
+	     <h2>Practice Problems</h2>
+		 
+		 <div class="problem">
+        <strong>Problem 1:</strong><br>
+        How many ways can 5 people be arranged in a line?
+        
+        
+        <details>
+          <summary>Show Answer</summary>
+          <p><math><mn mathvariant="bold">120</mn></math> ways.</p>
+        </details>
+      
+        </div>
+
+    <div class="problem">
+        <strong>Problem 2:</strong><br>
+        Find <math><mi>P</mi><mo>(</mo><mn>6</mn><mo>,</mo><mn>2</mn><mo>)</mo></math>.
+        
+        <details>
+          <summary>Show Answer</summary>
+          <p><math><mi>P</mi><mo>(</mo><mn>6</mn><mo>,</mo><mn>2</mn><mo>)</mo><mo>=</mo><mfrac><mrow><mn>6</mn><mo>!</mo></mrow><mrow><mo>(</mo><mn>6</mn><mo>-</mo><mn>2</mn><mo>)</mo><mo>!</mo></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>6</mn><mo>!</mo></mrow><mrow><mn>4</mn><mo>!</mo></mrow></mfrac><mo>=</mo><mn>6</mn><mo>&#xd7;</mo><mn>5</mn><mo>=</mo><mn mathvariant="bold">30</mn></math> </p>
+        </details>
+        
+       
+    </div>
+
+    <div class="problem">
+        <strong>Problem 3:</strong><br>
+        How many 3-letter arrangements can be formed from the letters A, B, C, D, E (no repetition)?
+        
+         <details>
+          <summary>Show Answer</summary>
+          <p><math><mi>P</mi><mo>(</mo><mn>5</mn><mo>,</mo><mn>3</mn><mo>)</mo><mo>=</mo><mfrac><mrow><mn>5</mn><mo>!</mo></mrow><mrow><mn>2</mn><mo>!</mo></mrow></mfrac><mo>=</mo><mn>5</mn><mo>&#xd7;</mo><mn>4</mn><mo>&#xd7;</mo><mn>3</mn><mo>=</mo><mn mathvariant="bold">60</mn></math> arrangements.</p>
+        </details>
+        
+    </div>
+
+    <div class="problem">
+        <strong>Problem 4:</strong><br>
+        In how many ways can a president, vice president, and treasurer be elected from a club of 10 members?
+        
+         <details>
+          <summary>Show Answer</summary>
+          <p> <math><mi>P</mi><mo>(</mo><mn>10</mn><mo>,</mo><mn>3</mn><mo>)</mo><mo>=</mo><mfrac><mrow><mn>10</mn><mo>!</mo></mrow><mrow><mn>7</mn><mo>!</mo></mrow></mfrac><mo>=</mo><mn>10</mn><mo>&#xd7;</mo><mn>9</mn><mo>&#xd7;</mo><mn>8</mn><mo>=</mo><mn mathvariant="bold">720</mn></math> ways.</p>
+        </details>
+        
+    </div>
+
+    <div class="problem">
+        <strong>Problem 5:</strong><br>
+        How many distinct arrangements are there of the words in the phrase <strong>Lights Camera Action</strong>?
+        
+          <details>
+          <summary>Show Answer</summary>
+          <p><math><mi>P</mi><mo>(</mo><mn>3</mn><mo>,</mo><mn>3</mn><mo>)</mo><mo>=</mo><mn>3</mn><mo>!</mo><mo>=</mo><mn>6</mn></math> arrangements: Lights Camera Action , Lights Action Camera , Action Lights Camera, Action Camera Lights, Camera Action Lights, Camera Lights Action.</p>
+        </details>
+   
+	    
+	</div>
+	</div>
+   </section>
+   
+   <section>
+    
+	
+	
+    <div class="text-content">
+	<h2>Challenge Problems</h2>
+    <ol class="challenge">
+        <li>
+            A race has 8 runners. How many ways can gold, silver, and bronze medals be awarded?<br>
+        </li>
+
+        <li>
+            How many 4-digit PINs can be formed from the digits 1–9 if no digit is repeated?<br>
+        </li>
+
+        <li>
+            Evaluate: <math style="font-size: 1.5rem;" ><mfrac displaystyle="true"><mrow><mi>P</mi><mo>(</mo><mn>8</mn><mo>,</mo><mn>3</mn><mo>)</mo></mrow><mrow><mi>P</mi><mo>(</mo><mn>4</mn><mo>,</mo><mn>2</mn><mo>)</mo></mrow></mfrac></math><br>
+        </li>
+
+        <li>
+            Is <math><mi>P</mi><mo>(</mo><mi>n</mi><mo>,</mo><mn>0</mn><mo>)</mo><mo>=</mo><mn>1</mn></math> for all <math><mi>n</mi><mo>&#x2265;</mo><mn>0</mn></math>? Explain using the formula.<br>
+        </li>
+
+        <li>
+            A bookshelf holds 6 different books. How many ways can all 6 be arranged if a specific book must always be placed first?
+        </li>
+    </ol>
+	</div>
+</section>
+
+</main>
+
+<footer>
+    <p>Discrete Mathematics • Permutations and Counting Practice</p>
+</footer>
+	
+	
+	
+
+  </main>
+
+</body>
+</html>
